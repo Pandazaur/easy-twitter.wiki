@@ -2,4 +2,4 @@
 
 This module is based on the **npm twitter module**
 
-_Documentation comming soon ..._
+_Documentation coming soon ..._
