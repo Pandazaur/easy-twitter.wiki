@@ -11,7 +11,7 @@ When you have installed and include this twitter module, you have to create a ne
 var twitter = new TwitterClient({consumer_key: "xxxx", 
                                  consumer_secret: "yyyy",
                                  access_token_key: "zzzz", 
-                                 access_token_secret : "aaaa"}
+                                 access_token_secret : "aaaa"});
 ```
 ___
 ### Usage
