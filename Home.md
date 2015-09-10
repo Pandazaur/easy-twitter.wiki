@@ -57,7 +57,7 @@ var secondTwitterAccount = '@iAmAlphaZz'
 
 twitter.follow(twitterAccount)
     .then(function(data) {
-        console.log('You're now following :' + data.user);    
+        console.log('You\'re now following :' + data.user);    
     })
     .catch(function(err) {
         console.log(err.error);
@@ -74,7 +74,7 @@ var secondTwitterAccount = '@iAmAlphaZz'
 
 twitter.unfollow(twitterAccount)
     .then(function(data) {
-        console.log('You're now following :' + data.user);    
+        console.log('You\'re now following :' + data.user);    
     })
     .catch(function(err) {
         console.log(err.error);
