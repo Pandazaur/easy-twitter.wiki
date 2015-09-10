@@ -48,7 +48,7 @@ twitter.uploadMedia(message, path)
 ```
 
 #### Follow a twitter account
-You can follow someone with the method `follow()` with the `name`` of the twitter account in parameter. You can pass in parameter the name of the account with or without the '@'.
+You can follow someone with the method `follow()` with the `name` of the twitter account in parameter. You can pass in parameter the name of the account with or without the '@'.
 
 ```javascript
 //_Both the variables are correct
