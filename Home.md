@@ -47,4 +47,37 @@ twitter.uploadMedia(message, path)
     });
 ```
 
+#### Follow a twitter account
+You can follow someone with the method `follow()` with the `name`` of the twitter account in parameter. You can pass in parameter the name of the account with or without the '@'.
+
+```javascript
+//_Both the variables are correct
+var twitterAccount = 'iAmAlphaZz'
+var secondTwitterAccount = '@iAmAlphaZz'
+
+twitter.follow(twitterAccount)
+    .then(function(data) {
+        console.log('You're now following :' + data.user);    
+    })
+    .catch(function(err) {
+        console.log(err.error);
+    });
+```
+
+#### Unfollow a twitter account
+The `unfollow()` method is used like the `follow()` method: you just have to pass in parameter the name of the twitter account.
+
+```javascript
+//_Both the variables are correct
+var twitterAccount = 'iAmAlphaZz'
+var secondTwitterAccount = '@iAmAlphaZz'
+
+twitter.unfollow(twitterAccount)
+    .then(function(data) {
+        console.log('You're now following :' + data.user);    
+    })
+    .catch(function(err) {
+        console.log(err.error);
+    });
+```
 
